@@ -1,0 +1,147 @@
+.settings-page {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background: #f8fafc;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.settings-container {
+  background: #fff;
+  width: 100%;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  padding: 30px;
+}
+
+.settings-container h2 {
+  margin-bottom: 10px;
+  color: #334155;
+}
+
+.intro {
+  margin-bottom: 25px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+.settings-section {
+  margin-bottom: 35px;
+}
+
+.settings-section h3 {
+  font-size: 1.2rem;
+  color: #334155;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #38bdf8;
+  outline: none;
+}
+
+.save-btn {
+  background: #38bdf8;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.save-btn:hover {
+  background: #0ea5e9;
+}
+
+.save-btn.danger {
+  background: #ef4444;
+}
+
+.save-btn.danger:hover {
+  background: #dc2626;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .settings-container {
+    padding: 20px;
+  }
+
+  .settings-section h3 {
+    font-size: 1rem;
+  }
+}
+
+/* Dark Theme */
+.settings-page.dark {
+  background: #1a1a1a;
+}
+
+.settings-page.dark .settings-container {
+  background: #2d2d2d;
+  color: #e5e5e5;
+}
+
+.settings-page.dark .settings-container h2 {
+  color: #e5e5e5;
+}
+
+.settings-page.dark .intro {
+  color: #a3a3a3;
+}
+
+.settings-page.dark .settings-section h3 {
+  color: #e5e5e5;
+}
+
+.settings-page.dark .form-group label {
+  color: #d1d5db;
+}
+
+.settings-page.dark .form-group input,
+.settings-page.dark .form-group select {
+  background: #404040;
+  border-color: #6b7280;
+  color: #e5e5e5;
+}
+
+.settings-page.dark .save-btn {
+  background: #2563eb;
+}
+
+.settings-page.dark .save-btn:hover {
+  background: #1d4ed8;
+}
+
+.settings-page.dark .save-btn.danger {
+  background: #dc2626;
+}
+
+.settings-page.dark .save-btn.danger:hover {
+  background: #b91c1c;
+}

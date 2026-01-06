@@ -1,0 +1,106 @@
+.profile-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  background: #f8fafc;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.profile-card {
+  background: #fff;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  padding: 30px;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile-avatar {
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.profile-name {
+  margin-top: 15px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.profile-role {
+  font-size: 1rem;
+  color: #64748b;
+  margin-top: 5px;
+}
+
+.profile-details,
+.profile-info,
+.profile-skills {
+  margin-bottom: 25px;
+}
+
+.profile-details h3,
+.profile-info h3,
+.profile-skills h3 {
+  font-size: 1.2rem;
+  color: #334155;
+  margin-bottom: 10px;
+}
+
+.profile-details p {
+  color: #475569;
+  line-height: 1.5;
+}
+
+.profile-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.profile-info li {
+  margin: 8px 0;
+  color: #475569;
+}
+
+.profile-info strong {
+  color: #0f172a;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-list span {
+  background: #e0f2fe;
+  color: #0ea5e9;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-card {
+    padding: 20px;
+  }
+
+  .profile-name {
+    font-size: 1.3rem;
+  }
+
+  .skills-list {
+    gap: 8px;
+  }
+}
